@@ -5,6 +5,9 @@ Turn your finger into a wireless computer mouse! 🤯 This DIY wearable electron
 📺 Watch the full build tutorial on YouTube (Pro6IoT): Turn Your Finger Into a Wireless Mouse! 🤯
 
 ✨ Features
+<img width="1344" height="756" alt="image" src="https://github.com/user-attachments/assets/033cfa14-2a77-43d9-b423-e99cfd206792" />
+
+
 
 • Wireless BLE HID Control: Connects directly to your PC, laptop, or tablet via Bluetooth with zero external receivers required.
 • Motion-Based Cursor Tracking: Translates wrist and finger tilts into real-time X/Y mouse movement.
