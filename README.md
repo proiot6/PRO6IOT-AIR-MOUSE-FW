@@ -51,5 +51,4 @@ SCL	GPIO 5 (0:33)	I2C Clock
 🤝 Connect & Support
 
 If you found this project helpful, don't forget to ⭐ Star this repository and subscribe to Pro6IoT on YouTube for more ESP32, IoT, and DIY electronics builds!
-If you share the exact libraries used in your sketch (like ESP32-BLE-Mouse or Adafruit_MPU6050) and the GPIO pin used for the click button, I can add exact installation steps and complete the pinout table for your repository.
-Try without personalization
+Libraries Hijel HID BLEMouse 
