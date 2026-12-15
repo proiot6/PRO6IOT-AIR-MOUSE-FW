@@ -27,7 +27,7 @@ Turn your finger into a wireless computer mouse! 🤯 This DIY wearable electron
 
 🔌 Wiring Diagram & Pinout
 
-💡 Build Tip: Solder wires directly to the boards without header pins to keep the ring compact, and insulate all exposed joints with hot glue or tape to prevent shorts (0:25).
+💡 Build Tip: Solder wires directly to the boards without header pins to keep the ring compact, and insulate all exposed joints with hot glue or tape to prevent shorts or use wires from a dc motor the thin wire is insulated and won’t short u just have to scrape the end of wire just a little with a blade then then solder to make the conduct (0:25).
 
 MPU6050 Pin	ESP32-C3 Super Mini Pin	Notes
 VCC	3.3V (0:42)	Power supply
